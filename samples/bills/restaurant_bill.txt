@@ -1,0 +1,24 @@
+             DAWAT-E-HYDERABAD FAMILY RESTAURANT (fictional sample)
+             Banjara Hills Road No. 1, Hyderabad
+             FSSAI: 1362XXXXXXXXXX   GSTIN: 36XXXXX0000X1Z9
+--------------------------------------------------------------
+Table: 12     Covers: 4     Bill: R-55120     Date: 22-11-2026
+--------------------------------------------------------------
+Item                              Qty     Price     Amount
+--------------------------------------------------------------
+Mutton Dum Biryani (Full)          2      420.00     840.00
+Chicken 65                         1      290.00     290.00
+Paneer Butter Masala               1      260.00     260.00
+Dal Tadka                          1      180.00     180.00
+Butter Naan                        6       50.00     300.00
+Jeera Rice                         1      170.00     170.00
+Double Ka Meetha                   2      110.00     220.00
+Fresh Lime Soda                    4       80.00     320.00
+Mineral Water 1L                   2       30.00      60.00
+--------------------------------------------------------------
+                                   Sub Total       2,640.00
+                                   CGST 2.5%          66.00
+                                   SGST 2.5%          66.00
+                                   GRAND TOTAL     2,772.00
+--------------------------------------------------------------
+                  Thank you for dining with us!

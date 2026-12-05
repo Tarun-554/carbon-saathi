@@ -1,0 +1,140 @@
+{
+ "bill": {
+  "bill_type": "restaurant",
+  "merchant": "Dawat-e-Hyderabad Family Restaurant",
+  "bill_date": "22-11-2026",
+  "period_days": 0,
+  "total_inr": 2772.0,
+  "lines": [
+   {
+    "text_on_bill": "Mutton Dum Biryani (Full)",
+    "quantity_on_bill": "2",
+    "factor_key": "mutton",
+    "quantity": 0.5,
+    "conversion_note": "2 full plates x 250 g mutton",
+    "price_inr": 840
+   },
+   {
+    "text_on_bill": "Mutton Dum Biryani (Full)",
+    "quantity_on_bill": "2",
+    "factor_key": "rice",
+    "quantity": 0.6,
+    "conversion_note": "2 full plates x 300 g rice",
+    "price_inr": 0
+   },
+   {
+    "text_on_bill": "Chicken 65",
+    "quantity_on_bill": "1",
+    "factor_key": "chicken",
+    "quantity": 0.3,
+    "conversion_note": "1 plate x 300 g chicken",
+    "price_inr": 290
+   },
+   {
+    "text_on_bill": "Paneer Butter Masala",
+    "quantity_on_bill": "1",
+    "factor_key": "cheese",
+    "quantity": 0.2,
+    "conversion_note": "200 g paneer plus butter and cream",
+    "price_inr": 260
+   },
+   {
+    "text_on_bill": "Dal Tadka",
+    "quantity_on_bill": "1",
+    "factor_key": "pulses",
+    "quantity": 0.1,
+    "conversion_note": "1 bowl x 100 g dry dal",
+    "price_inr": 180
+   },
+   {
+    "text_on_bill": "Butter Naan",
+    "quantity_on_bill": "6",
+    "factor_key": "wheat",
+    "quantity": 0.48,
+    "conversion_note": "6 naan x 80 g maida",
+    "price_inr": 300
+   },
+   {
+    "text_on_bill": "Jeera Rice",
+    "quantity_on_bill": "1",
+    "factor_key": "rice",
+    "quantity": 0.15,
+    "conversion_note": "1 plate x 150 g rice",
+    "price_inr": 170
+   },
+   {
+    "text_on_bill": "Double Ka Meetha",
+    "quantity_on_bill": "2",
+    "factor_key": "milk",
+    "quantity": 0.3,
+    "conversion_note": "2 servings x 150 ml milk",
+    "price_inr": 220
+   },
+   {
+    "text_on_bill": "Double Ka Meetha",
+    "quantity_on_bill": "2",
+    "factor_key": "cane_sugar",
+    "quantity": 0.08,
+    "conversion_note": "2 servings x 40 g sugar",
+    "price_inr": 0
+   },
+   {
+    "text_on_bill": "Fresh Lime Soda",
+    "quantity_on_bill": "4",
+    "factor_key": "citrus",
+    "quantity": 0.2,
+    "conversion_note": "4 x 50 g lime",
+    "price_inr": 320
+   },
+   {
+    "text_on_bill": "Mineral Water 1L",
+    "quantity_on_bill": "2",
+    "factor_key": "unknown",
+    "quantity": 0,
+    "conversion_note": "",
+    "price_inr": 60
+   }
+  ],
+  "unreadable": [],
+  "top_slab_rate_inr": 0
+ },
+ "plan": {
+  "headline": "A great family dinner. The mutton biryani is most of it, and one swap cuts nearly a quarter.",
+  "already_good": [
+   "Dal tadka and naan add very little.",
+   "Fresh lime soda is far lower-carbon than bottled cold drinks."
+  ],
+  "swaps": [
+   {
+    "title": "Make one of the biryanis chicken",
+    "from_key": "mutton",
+    "from_quantity": 0.25,
+    "to_key": "chicken",
+    "to_quantity": 0.25,
+    "rupee_change": -80,
+    "how": "Next time, get one mutton and one chicken dum biryani for the table. Everyone still gets biryani.",
+    "assumption": "One full plate: 250 g mutton replaced by 250 g chicken; chicken biryani is usually about Rs 80 cheaper."
+   },
+   {
+    "title": "Pair the paneer with a chana dish",
+    "from_key": "cheese",
+    "from_quantity": 0.1,
+    "to_key": "pulses",
+    "to_quantity": 0.1,
+    "rupee_change": -40,
+    "how": "Swap half the paneer dish for a second dal or a chana masala.",
+    "assumption": "100 g paneer replaced by 100 g chana."
+   },
+   {
+    "title": "Share one Double Ka Meetha",
+    "from_key": "milk",
+    "from_quantity": 0.15,
+    "to_key": "none",
+    "to_quantity": 0,
+    "rupee_change": -110,
+    "how": "Order one dessert for two people. It's rich enough to share.",
+    "assumption": "One serving less: 150 ml milk."
+   }
+  ]
+ }
+}

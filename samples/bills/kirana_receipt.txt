@@ -1,0 +1,31 @@
+          SHARMA GENERAL & KIRANA STORE (fictional sample)
+          Sector 15, Rohini, Delhi 110089
+          GSTIN: 07ABCDE1234F1Z5   Ph: 98XXXXXX10
+------------------------------------------------------
+Bill No: 2241        Date: 01/11/2026     Time: 18:42
+------------------------------------------------------
+Item                      Qty      Rate      Amount
+------------------------------------------------------
+Basmati Rice              5 kg     98.00     490.00
+Aashirvaad Atta           10 kg    47.50     475.00
+Toor Dal                  2 kg    165.00     330.00
+Moong Dal                 1 kg    128.00     128.00
+Amul Taaza Milk 1L        15 pc    56.00     840.00
+Amul Paneer 200g          4 pc     95.00     380.00
+Amul Butter 500g          1 pc    285.00     285.00
+Chicken Curry Cut         2 kg    240.00     480.00
+Mutton                    1 kg    780.00     780.00
+Eggs (Tray 30)            1 pc    210.00     210.00
+Onion                     3 kg     40.00     120.00
+Potato                    3 kg     30.00      90.00
+Tomato                    2 kg     36.00      72.00
+Bhindi                    1 kg     60.00      60.00
+Banana                    2 dz     60.00     120.00
+Fortune Sunflower Oil 1L  2 pc    155.00     310.00
+Sugar                     2 kg     46.00      92.00
+Parle-G 800g              2 pc     90.00     180.00
+Surf Excel 1kg            1 pc    140.00     140.00
+------------------------------------------------------
+Total Items: 19                     TOTAL  Rs 5,582.00
+------------------------------------------------------
+     Thank you! Visit again.  Goods once sold will not be taken back.

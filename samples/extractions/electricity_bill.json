@@ -1,0 +1,69 @@
+{
+ "bill": {
+  "bill_type": "electricity",
+  "merchant": "Namma Power Distribution Co. Ltd.",
+  "bill_date": "05-06-2026",
+  "period_days": 61,
+  "total_inr": 5024.0,
+  "lines": [
+   {
+    "text_on_bill": "Units Consumed (kWh)",
+    "quantity_on_bill": "538",
+    "factor_key": "grid_electricity",
+    "quantity": 538,
+    "conversion_note": "",
+    "price_inr": 5024.0
+   }
+  ],
+  "unreadable": [],
+  "top_slab_rate_inr": 7.0
+ },
+ "plan": {
+  "headline": "Your use jumped 31% from last summer (412 to 538 units), so there is real room to save.",
+  "already_good": [
+   "You are on a domestic tariff with a 4 kW load, which suits a 2-3 person flat."
+  ],
+  "swaps": [
+   {
+    "title": "Set the AC to 24°C with a fan",
+    "from_key": "grid_electricity",
+    "from_quantity": 70,
+    "to_key": "none",
+    "to_quantity": 0,
+    "rupee_change": 0,
+    "how": "BEE recommends 24°C as the default. Run the ceiling fan on low with the AC so the room feels cooler.",
+    "assumption": "The AC runs about 4 hours a day at ~1.2 kW, roughly 290 of these 538 units. Each degree warmer saves about 6%, so 20°C to 24°C saves ~70 units."
+   },
+   {
+    "title": "Replace old tube lights with LED",
+    "from_key": "grid_electricity",
+    "from_quantity": 40,
+    "to_key": "none",
+    "to_quantity": 0,
+    "rupee_change": 0,
+    "how": "Swap 5 old 40 W tube lights for 20 W LED battens (about Rs 250 each, pays back in under a year).",
+    "assumption": "5 lights x 20 W saved x 6.5 hours a day x 61 days = ~40 units."
+   },
+   {
+    "title": "Switch geyser off after 15 minutes",
+    "from_key": "grid_electricity",
+    "from_quantity": 30,
+    "to_key": "none",
+    "to_quantity": 0,
+    "rupee_change": 0,
+    "how": "Use a plug timer (Rs 300) so a 2 kW geyser heats once in the morning instead of staying on.",
+    "assumption": "Cutting 15 minutes of standby heating a day on a 2 kW geyser saves ~30 units in 61 days."
+   },
+   {
+    "title": "Use the fridge's eco mode",
+    "from_key": "grid_electricity",
+    "from_quantity": 12,
+    "to_key": "none",
+    "to_quantity": 0,
+    "rupee_change": 0,
+    "how": "Set the fridge to 4°C, keep 2 inches of gap behind it and check the door seal.",
+    "assumption": "A 250 L fridge saves about 0.2 units a day in eco mode."
+   }
+  ]
+ }
+}

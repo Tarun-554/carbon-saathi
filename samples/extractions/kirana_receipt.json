@@ -1,0 +1,214 @@
+{
+ "bill": {
+  "bill_type": "grocery",
+  "merchant": "Sharma General & Kirana Store",
+  "bill_date": "01/11/2026",
+  "period_days": 0,
+  "total_inr": 5582.0,
+  "lines": [
+   {
+    "text_on_bill": "Basmati Rice",
+    "quantity_on_bill": "5 kg",
+    "factor_key": "rice",
+    "quantity": 5,
+    "conversion_note": "",
+    "price_inr": 490
+   },
+   {
+    "text_on_bill": "Aashirvaad Atta",
+    "quantity_on_bill": "10 kg",
+    "factor_key": "wheat",
+    "quantity": 10,
+    "conversion_note": "",
+    "price_inr": 475
+   },
+   {
+    "text_on_bill": "Toor Dal",
+    "quantity_on_bill": "2 kg",
+    "factor_key": "pulses",
+    "quantity": 2,
+    "conversion_note": "",
+    "price_inr": 330
+   },
+   {
+    "text_on_bill": "Moong Dal",
+    "quantity_on_bill": "1 kg",
+    "factor_key": "pulses",
+    "quantity": 1,
+    "conversion_note": "",
+    "price_inr": 128
+   },
+   {
+    "text_on_bill": "Amul Taaza Milk 1L",
+    "quantity_on_bill": "15 pc",
+    "factor_key": "milk",
+    "quantity": 15,
+    "conversion_note": "15 packs x 1 L",
+    "price_inr": 840
+   },
+   {
+    "text_on_bill": "Amul Paneer 200g",
+    "quantity_on_bill": "4 pc",
+    "factor_key": "cheese",
+    "quantity": 0.8,
+    "conversion_note": "4 packs x 200 g",
+    "price_inr": 380
+   },
+   {
+    "text_on_bill": "Amul Butter 500g",
+    "quantity_on_bill": "1 pc",
+    "factor_key": "cheese",
+    "quantity": 0.5,
+    "conversion_note": "1 pack x 500 g",
+    "price_inr": 285
+   },
+   {
+    "text_on_bill": "Chicken Curry Cut",
+    "quantity_on_bill": "2 kg",
+    "factor_key": "chicken",
+    "quantity": 2,
+    "conversion_note": "",
+    "price_inr": 480
+   },
+   {
+    "text_on_bill": "Mutton",
+    "quantity_on_bill": "1 kg",
+    "factor_key": "mutton",
+    "quantity": 1,
+    "conversion_note": "",
+    "price_inr": 780
+   },
+   {
+    "text_on_bill": "Eggs (Tray 30)",
+    "quantity_on_bill": "1 pc",
+    "factor_key": "eggs",
+    "quantity": 1.8,
+    "conversion_note": "30 eggs x 0.06 kg",
+    "price_inr": 210
+   },
+   {
+    "text_on_bill": "Onion",
+    "quantity_on_bill": "3 kg",
+    "factor_key": "onions",
+    "quantity": 3,
+    "conversion_note": "",
+    "price_inr": 120
+   },
+   {
+    "text_on_bill": "Potato",
+    "quantity_on_bill": "3 kg",
+    "factor_key": "potatoes",
+    "quantity": 3,
+    "conversion_note": "",
+    "price_inr": 90
+   },
+   {
+    "text_on_bill": "Tomato",
+    "quantity_on_bill": "2 kg",
+    "factor_key": "tomatoes",
+    "quantity": 2,
+    "conversion_note": "",
+    "price_inr": 72
+   },
+   {
+    "text_on_bill": "Bhindi",
+    "quantity_on_bill": "1 kg",
+    "factor_key": "other_veg",
+    "quantity": 1,
+    "conversion_note": "",
+    "price_inr": 60
+   },
+   {
+    "text_on_bill": "Banana",
+    "quantity_on_bill": "2 dz",
+    "factor_key": "bananas",
+    "quantity": 2.88,
+    "conversion_note": "24 bananas x 0.12 kg",
+    "price_inr": 120
+   },
+   {
+    "text_on_bill": "Fortune Sunflower Oil 1L",
+    "quantity_on_bill": "2 pc",
+    "factor_key": "unknown",
+    "quantity": 0,
+    "conversion_note": "",
+    "price_inr": 310
+   },
+   {
+    "text_on_bill": "Sugar",
+    "quantity_on_bill": "2 kg",
+    "factor_key": "cane_sugar",
+    "quantity": 2,
+    "conversion_note": "",
+    "price_inr": 92
+   },
+   {
+    "text_on_bill": "Parle-G 800g",
+    "quantity_on_bill": "2 pc",
+    "factor_key": "unknown",
+    "quantity": 0,
+    "conversion_note": "",
+    "price_inr": 180
+   },
+   {
+    "text_on_bill": "Surf Excel 1kg",
+    "quantity_on_bill": "1 pc",
+    "factor_key": "unknown",
+    "quantity": 0,
+    "conversion_note": "",
+    "price_inr": 140
+   }
+  ],
+  "unreadable": [],
+  "top_slab_rate_inr": 0
+ },
+ "plan": {
+  "headline": "Most of this bill's footprint comes from just two items: mutton and dairy.",
+  "already_good": [
+   "Dal, atta and seasonal vegetables are some of the lowest-carbon foods there are.",
+   "Onions, potatoes and bananas together are under 4 kg CO2e."
+  ],
+  "swaps": [
+   {
+    "title": "Make one mutton meal a rajma night",
+    "from_key": "mutton",
+    "from_quantity": 0.5,
+    "to_key": "pulses",
+    "to_quantity": 0.5,
+    "rupee_change": -310,
+    "how": "Keep mutton for Sunday and cook rajma or chole on the other day. Pressure-cooked rajma chawal is just as filling.",
+    "assumption": "Half of the 1 kg of mutton (Rs 780/kg) replaced by 500 g rajma (about Rs 160/kg)."
+   },
+   {
+    "title": "Swap half the basmati for bajra or jowar",
+    "from_key": "rice",
+    "from_quantity": 2.5,
+    "to_key": "millets_maize",
+    "to_quantity": 2.5,
+    "rupee_change": -45,
+    "how": "Make bajra or jowar roti for dinner a few nights a week, or try ragi dosa. Millets grow without flooded fields.",
+    "assumption": "2.5 kg basmati (Rs 98/kg) replaced by bajra/jowar flour (about Rs 80/kg)."
+   },
+   {
+    "title": "Cook with oil instead of butter",
+    "from_key": "cheese",
+    "from_quantity": 0.5,
+    "to_key": "none",
+    "to_quantity": 0,
+    "rupee_change": -285,
+    "how": "Use the sunflower oil you already buy for tadka, and keep butter for special days.",
+    "assumption": "Skipping the 500 g butter pack this month; butter is counted with the dairy-fat factor."
+   },
+   {
+    "title": "Half the chicken as egg bhurji",
+    "from_key": "chicken",
+    "from_quantity": 1,
+    "to_key": "eggs",
+    "to_quantity": 0.6,
+    "rupee_change": -114,
+    "how": "Egg curry or bhurji twice a week gives the same protein for less money.",
+    "assumption": "1 kg chicken (Rs 240) replaced by 10 eggs (0.6 kg, about Rs 70)."
+   }
+  ]
+ }
+}

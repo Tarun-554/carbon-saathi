@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carbon Saathi: the carbon footprint of your bills</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand"><span class="leaf">🌱</span> Carbon Saathi</div>
+      <p class="tag">Snap an electricity bill or grocery receipt. See its carbon footprint and cheaper, greener swaps.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="demo-banner" class="banner" hidden>
+      Demo mode: try the three sample bills. Add a Claude API key to read your own photos.
+    </div>
+
+    <section class="card input-card">
+      <div class="drop" id="drop">
+        <input type="file" id="file" accept="image/*,application/pdf,.txt" hidden>
+        <div class="drop-icon">📷</div>
+        <p><strong>Upload a photo or PDF of a bill</strong></p>
+        <p class="muted">Electricity, kirana or supermarket receipt, LPG cash memo, petrol pump or restaurant bill</p>
+        <button class="btn" id="pick">Choose photo</button>
+        <p id="file-name" class="muted small"></p>
+      </div>
+
+      <details class="paste">
+        <summary>Or paste the bill text</summary>
+        <textarea id="text" rows="6" placeholder="Paste the text of a bill here"></textarea>
+      </details>
+
+      <div class="row">
+        <label>Explain in
+          <select id="lang"></select>
+        </label>
+        <button class="btn primary" id="go">Find my footprint</button>
+      </div>
+
+      <div class="samples">
+        <span class="muted">Try a sample:</span>
+        <span id="sample-buttons"></span>
+      </div>
+    </section>
+
+    <section id="loading" class="card loading" hidden>
+      <div class="spinner"></div>
+      <p>Claude is reading your bill line by line…</p>
+    </section>
+
+    <section id="error" class="card error" hidden></section>
+
+    <section id="result" hidden>
+      <div class="card hero">
+        <div class="hero-main">
+          <div class="muted small" id="r-merchant"></div>
+          <div class="big"><span id="r-total"></span> <span class="unit">kg CO₂e</span></div>
+          <div id="r-compare" class="compare"></div>
+        </div>
+        <div class="hero-side">
+          <p id="r-headline" class="headline"></p>
+          <button class="btn" id="add-tracker">+ Add to my month</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Where it comes from</h2>
+          <div id="r-lines" class="bars"></div>
+          <p id="r-notcounted" class="muted small"></p>
+        </div>
+
+        <div class="card">
+          <h2>Cheaper, greener swaps</h2>
+          <div id="r-savings" class="savings"></div>
+          <div id="r-swaps"></div>
+          <div id="r-good"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="tracker">
+      <h2>My month</h2>
+      <p class="muted small">Bills you add are kept only in this browser.</p>
+      <div id="tracker-body"></div>
+    </section>
+
+    <section class="card how">
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Claude reads the bill.</strong> Claude Opus 5.5 looks at the photo, copies each line and maps it to one emission factor from a fixed list. It never makes up a carbon number.</li>
+        <li><strong>Python does the maths.</strong> Each line's quantity is multiplied by a published factor, so every number can be traced to its source.</li>
+        <li><strong>Claude suggests swaps</strong> for things actually on your bill, and the savings are worked out from the same factors. Electricity savings use your bill's own tariff.</li>
+      </ol>
+      <details>
+        <summary>Emission factors and sources</summary>
+        <div id="factor-table"></div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="wrap muted small">
+    Estimates from CEA (grid electricity, FY 2023-24), IPCC 2006 (fuels) and Poore &amp; Nemecek 2018 (food). Real footprints vary with how food is grown and transported.
+    <span id="model"></span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

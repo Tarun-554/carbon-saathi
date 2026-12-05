@@ -1,0 +1,27 @@
+NAMMA POWER DISTRIBUTION CO. LTD.  (fictional sample)
+Electricity Bill - LT-2(a) Domestic
+-------------------------------------------------------
+Bill No: NP/2026/0458812         Bill Date: 05-06-2026
+Account ID: 7745 2210 93         Sub Division: HSR Layout
+Consumer: Priya Raman (fictional)
+Address: Flat 304, Lakeview Apartments, Bengaluru 560102
+Sanctioned Load: 4 kW            Meter No: NPD-88123
+-------------------------------------------------------
+Billing Period: 05-04-2026 to 04-06-2026  (61 days)
+Present Reading (04-06-2026):   18,642
+Previous Reading (05-04-2026):  18,104
+Units Consumed (kWh):              538
+-------------------------------------------------------
+Fixed Charges (4 kW x 2 months)        Rs   880.00
+Energy Charges
+   0 - 100 units  @ Rs 4.75            Rs   475.00
+   above 100 units (438) @ Rs 7.00     Rs 3,066.00
+Fuel Adjustment Charges (538 x 0.35)   Rs   188.30
+Electricity Tax @ 9%                   Rs   414.84
+-------------------------------------------------------
+Total Amount Payable                   Rs 5,024.14
+Rounded                                Rs 5,024.00
+Due Date: 19-06-2026
+-------------------------------------------------------
+Average daily use: 8.8 units. Same period last year: 412 units.
+Pay online and get 0.25% rebate.
